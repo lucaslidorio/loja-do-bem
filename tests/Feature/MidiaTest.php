@@ -33,7 +33,7 @@ class MidiaTest extends TestCase
     {
         putenv('AWS_URL=');
         $this->refreshApplication();
-        config(['filesystems.disks.s3.bucket' => 'meu-bucket', 'filesystems.disks.s3.region' => 'sa-east-1', 'loja.media_disk' => 's3']);
+        config(['filesystems.disks.s3.bucket' => 'meu-bucket', 'filesystems.disks.s3.region' => 'sa-east-1', 'filesystems.disks.s3.key' => 'teste', 'filesystems.disks.s3.secret' => 'teste', 'loja.media_disk' => 's3']);
 
         $this->assertNull(config('filesystems.disks.s3.url'));
 
